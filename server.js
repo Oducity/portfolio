@@ -119,6 +119,16 @@ app.get("/building-construction", (req, res) => {
   });
 });
 
+// This route serves the project page
+app.get("/project", (req, res) => {
+  const siteTitle = "OducityTech Portfolio";
+  const title = "Portfolio Website";
+  res.render(path.join(__dirname, "src/views/project.ejs"), {
+    title,
+    siteTitle,
+  });
+});
+
 // This route serves the experience page
 app.get("/experience", (req, res) => {
   const siteTitle = "OducityTech Portfolio";
